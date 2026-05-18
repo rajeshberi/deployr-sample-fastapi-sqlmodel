@@ -1,0 +1,13 @@
+{
+  "name": "deployr-sample-fastapi-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "true",
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
